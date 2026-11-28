@@ -1,0 +1,1 @@
+import{W as n}from"./index-_ds4jEoV.js";import"./icons-se5K4YXe.js";import"./react-vendor-HiuT3-y_.js";import"./firebase-DR2l3c5a.js";import"./three-Dx24iFJS.js";class d extends n{async show(e){}async hide(e){}}export{d as SplashScreenWeb};
